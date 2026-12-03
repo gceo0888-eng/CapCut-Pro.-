@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>CapCut Replica</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/home.css"><link rel="stylesheet" href="css/template.css"><link rel="stylesheet" href="css/lab-ai.css"><link rel="stylesheet" href="css/library.css"><link rel="stylesheet" href="css/profile.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body><div id="app">
+<div id="splash"><div class="logo"></div><div class="bar"><i></i></div></div>
+<main>
+<section class="page active" id="page-edit"><div class="hero-bg"></div>
+<div class="topbar"><button class="promo" data-toast="Uji coba Standar hanya tampilan demo"><span data-i="gem"></span>Coba Standar selama 7 hari dengan biaya Rp0</button><button class="round dark" data-toast="Pencarian demo" data-i="search"></button></div>
+<div class="hero"><small>Video create</small><h1>Get started <span class="chev" data-i="chev"></span></h1>
+<div class="cards"><button class="big" id="newVideo"><span class="ic" data-i="plus"></span>Video baru</button><button class="big sm" id="editPhoto"><em>Seedream 5.5</em><span class="ic" data-i="photo"></span>Edit foto</button></div></div>
+<div class="grid" id="toolGrid"></div></section>
+<section class="page" id="page-template"><div class="searchrow"><div class="sbox"><input id="tplSearch" placeholder="Cari CapCut"><button data-i="search" id="tplGo"></button></div><button class="autocut" data-toast="AutoCut: demo"><span data-i="autocut"></span>AutoCut</button></div>
+<div class="chips" id="tplCats"></div><div class="masonry" id="tplList"></div></section>
+<section class="page" id="page-lab"><div class="labtop"><button class="pill" data-toast="Kredit: 0"><span data-i="spark"></span> 0</button><button class="round" id="labHist" data-i="history"></button></div>
+<h2>Apa yang akan kita buat hari ini?</h2>
+<div class="banner" id="labBanner"><div class="strip"><i style="--a:#d9c9b8;--b:#8a7a6a">DUCK</i><i style="--a:#e8d7c3;--b:#c4a98c"></i><i style="--a:#f3b6c8;--b:#5a3b2e">00:14</i><i style="--a:#1c3f8a;--b:#f0a0b0"></i><i style="--a:#2b2b33;--b:#d9a441">00:10</i></div><p>Remix konten viral<span class="chev" data-i="chev"></span></p></div>
+<div class="pills" id="labPills"></div>
+<div class="prompt"><textarea id="labPrompt" placeholder="Ubah Foto jadi Video Bergerak" rows="2"></textarea><div class="prow"><button class="c" id="labAdd" data-i="plus"></button><button class="c" data-toast="Pilih alat: demo" data-i="apps"></button><button class="c mic" id="labMic" data-i="mic"></button></div></div></section>
+<section class="page" id="page-library"><div class="libhead"><h2>Pustaka</h2><button data-i="search" data-toast="Cari proyek: demo"></button><button data-i="sort" data-toast="Urutkan: demo"></button><button data-i="more" data-toast="Menu tambahan: demo"></button></div>
+<div class="tabs" id="libTabs"></div><div class="chips lf" id="libFilters"></div><div id="libBody"></div><button class="fab" id="libFab"><span data-i="plusbox"></span>Buat</button></section>
+<section class="page" id="page-me"><div class="mebg"></div><button class="gear" data-i="gear" id="settingsBtn"></button>
+<div class="who" id="loginRow"><div class="avatar"></div><div><b>Ketuk untuk masuk</b><p>untuk menyinkronkan proyek dan tem…</p></div><span class="chev" data-i="chev"></span></div>
+<div class="std"><div class="stdt"><div><h3><span data-i="gem"></span>Standar</h3><p>Nikmati Standar selama 7 hari dengan b…</p></div><button id="trialBtn">Dapatkan uji coba gratis</button></div>
+<div class="feat"><div><span data-i="photo2"></span>Materi</div><div><span data-i="apps"></span>Alat Pro</div><div><span data-i="star"></span>Efek AI</div><div><span data-i="retouch"></span>Retouch</div></div></div>
+<button class="row" id="histRow"><span data-i="clock"></span>Lihat riwayat<span class="chev" data-i="chev"></span></button>
+<button class="row" id="helpRow"><span data-i="help"></span>Pusat Bantuan<span class="chev" data-i="chev"></span></button></section>
+</main>
+<nav id="nav"></nav><div id="toast"></div><div id="modal"><div class="sheet" id="sheet"></div></div>
+<input type="file" id="file" accept="video/*,image/*" multiple hidden></div>
+<script src="js/app.js"></script><script src="js/storage.js"></script><script src="js/interactions.js"></script><script src="js/navigation.js"></script><script src="js/home.js"></script><script src="js/template.js"></script><script src="js/lab-ai.js"></script><script src="js/library.js"></script><script src="js/profile.js"></script>
+<script>App.init()</script></body></html>

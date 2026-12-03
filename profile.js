@@ -1,0 +1,4 @@
+const Prof={init(){document.getElementById('loginRow').onclick=()=>Ix.modal('Masuk (demo)','Replika ini tidak terhubung ke akun CapCut dan tidak meminta kata sandi. Anda dapat melanjutkan sebagai pengguna lokal.',[['Tutup'],['Lanjut lokal',()=>Ix.toast('Mode lokal aktif'),1]]);
+ document.getElementById('settingsBtn').onclick=()=>Ix.modal('Pengaturan','Pengaturan demo: data proyek hanya disimpan di perangkat ini.',[['Hapus data lokal',()=>{localStorage.clear();Ix.toast('Data lokal dihapus');Lib.render()}],['Tutup',null,1]]);
+ document.getElementById('trialBtn').onclick=()=>Ix.toast('Uji coba hanya tampilan demo');document.getElementById('histRow').onclick=()=>Ix.toast('Riwayat kosong');
+ document.getElementById('helpRow').onclick=()=>Ix.modal('Pusat Bantuan','Ini replika UI untuk belajar, bukan produk resmi CapCut. Bantuan resmi ada di aplikasi CapCut asli.',[['Mengerti',null,1]])}};

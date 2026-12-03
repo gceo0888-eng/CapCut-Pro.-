@@ -1,0 +1,5 @@
+@media(max-width:380px){.hero h1{font-size:27px}.tool{font-size:10.5px}#page-lab h2{font-size:22px}}
+@media(min-width:420px){.hero{margin-top:130px}}
+@media(orientation:landscape) and (max-height:500px){#app{max-width:100%}.hero{margin-top:60px}}
+@media(min-width:481px){#app{box-shadow:0 0 30px rgba(0,0,0,.15)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
